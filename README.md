@@ -28,4 +28,6 @@ PLN `531200100101`, PDAM `770011223301`, Internet `880099001101`, Seminar `SEMNA
 `index.html` · `css/style.css` · `js/data.js` (data dummy) · `js/app.js` (logika)
 
 ## Screenshot & link demo
-(Tambahkan sendiri setelah dijalankan / di-deploy ke GitHub Pages.)
+link: https://sebastian010101.github.io/bayarkita/
+
+
