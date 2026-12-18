@@ -28,30 +28,29 @@ PLN `531200100101`, PDAM `770011223301`, Internet `880099001101`, Seminar `SEMNA
 `index.html` · `css/style.css` · `js/data.js` (data dummy) · `js/app.js` (logika)
 
 ## Screenshot & link demo
-https://sebastian010101.github.io/bayarkita/
 
-## Screenshot Dekstop
+## Screenshot Desktop
 
 ### Beranda
-![Beranda](screenshots/beranda.png)
+![Beranda](screenshots-dekstop/beranda.png)
 
 ### Bayar Tagihan
-![Tagihan](screenshots/tagihan.png)
+![Tagihan](screenshots-dekstop/tagihan.png)
 
 ### Biaya Kuliah / SPP
-![Biaya Kuliah](screenshots/biaya-kuliah.png)
+![Biaya Kuliah](screenshots-dekstop/biaya-kuliah.png)
 
 ### Pulsa & Paket Data
-![Pulsa dan Data](screenshots/pulsa-data.png)
+![Pulsa dan Data](screenshots-dekstop/pulsa-data.png)
 
 ### Riwayat dan Statistik
-![Riwayat](screenshots/riwayat.png)
+![Riwayat](screenshots-dekstop/riwayat.png)
 
 ### Profil
-![Profil](screenshots/profil.png)
+![Profil](screenshots-dekstop/profil.png)
 
 ### Bantuan / FAQ
-![Bantuan](screenshots/bantuan-faq.png)
+![Bantuan](screenshots-dekstop/bantuan-faq.png)
 
 ## Screenshot Mobile
 
@@ -66,8 +65,9 @@ https://sebastian010101.github.io/bayarkita/
 | Bantuan / FAQ |
 |---|
 | <img src="screenshots-mobile/bantuan-faq-mobile.png" width="220"> |
-## Pembuat
 
+## Pembuat
+link: https://sebastian010101.github.io/bayarkita/
 Nama: Sebastian Fhazri Wasono
 NIM: 231011402866
 Kelas: 07TPLE018
