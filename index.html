@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BayarKita – Tagihan, SPP & Pulsa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="top">
+  <div class="logo"><i class="fa-solid fa-wallet"></i> BayarKita</div>
+  <div class="hbtn"><button id="faq" class="icon" aria-label="Bantuan dan FAQ"><i class="fa-solid fa-circle-question"></i></button><button id="prof" class="icon" aria-label="Profil"><i class="fa-solid fa-user"></i></button><button id="theme" class="icon" aria-label="Ganti mode gelap/terang"><i class="fa-solid fa-moon"></i></button></div>
+</header>
+<nav id="nav" aria-label="Menu utama"></nav>
+<main id="main">
+  <div class="view" id="v-home"></div>
+  <div class="view" id="v-tagihan" hidden></div>
+  <div class="view" id="v-spp" hidden></div>
+  <div class="view" id="v-pulsa" hidden></div>
+  <div class="view" id="v-riwayat" hidden></div>
+  <div class="view" id="v-faq" hidden></div>
+  <div class="view" id="v-profil" hidden></div>
+</main>
+<div id="modal" class="modal" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="print-area" aria-hidden="true"></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
