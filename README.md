@@ -67,6 +67,7 @@ PLN `531200100101`, PDAM `770011223301`, Internet `880099001101`, Seminar `SEMNA
 | <img src="screenshots-mobile/bantuan-faq-mobile.png" width="220"> |
 
 ## Pembuat
+link demo: https://youtu.be/cOfA5Z5ZPlM
 link: https://sebastian010101.github.io/bayarkita/
 Nama: Sebastian Fhazri Wasono
 NIM: 231011402866
